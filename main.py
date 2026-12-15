@@ -7,7 +7,7 @@ import webbrowser
 import sys
 
 # verificador de chave da API
-genai.configure(api_key="AIzaSyAhifD6gwTUy_t6vd0wjaZnBhoNyVkZIMA", transport='rest')       
+genai.configure(api_key="", transport='rest')       
 # indicador de versao da Gemini AI
 model = genai.GenerativeModel("gemini-2.0-flash-exp")
 
